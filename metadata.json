@@ -1,0 +1,6 @@
+{
+  "name": "Fake Job & Recruitment Scam Detection Portal",
+  "description": "A rule-based cybersecurity platform for evaluating suspicious job postings, verifying recruiters, reporting recruitment fraud, and generating explainable risk assessment reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
